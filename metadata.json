@@ -1,0 +1,6 @@
+{
+  "name": "متجر الصفا الإلكتروني | Al Safa Store",
+  "description": "المتجر الإلكتروني الرسمي للصفا للمنتجات الورقية والمنظفات ومستلزمات المنزل والتجارة (قطاعي وجملة)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
